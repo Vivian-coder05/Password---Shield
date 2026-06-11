@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Shield AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header class="app-header">
+            <h2>🛡️ Password Shield</h2>
+            <p>Analyze and generate ultra-secure passwords.</p>
+        </header>
+
+        <main class="app-body">
+            <div class="input-area">
+                <input type="password" id="passwordInput" placeholder="Type a password...">
+                <button id="toggleVisibilityBtn">👁️</button>
+            </div>
+
+            <div class="meter-container">
+                <div id="strengthBar" class="strength-bar"></div>
+            </div>
+            <p id="strengthText" class="strength-text">Status: Empty</p>
+
+            <div class="requirements">
+                <h3>Security Requirements:</h3>
+                <ul>
+                    <li id="reqLength" class="invalid">❌ At least 12 characters</li>
+                    <li id="reqUpper" class="invalid">❌ Includes uppercase letter</li>
+                    <li id="reqNumber" class="invalid">❌ Includes a number</li>
+                    <li id="reqSpecial" class="invalid">❌ Includes a special char (!@#$)</li>
+                </ul>
+            </div>
+
+            <button id="generateBtn" class="action-btn">⚡ Generate Strong Password</button>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+    background-color: #0b0f19; /* Dark cyber background */
+    color: #f8fafc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 400px;
+    background-color: #111827;
+    border: 1px solid #1f2937;
+    border-radius: 20px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.7);
+    overflow: hidden;
+}
+
+.app-header {
+    background: linear-gradient(135deg, #1e1b4b, #311042);
+    padding: 25px 20px;
+    text-align: center;
+    border-bottom: 1px solid #374151;
+}
+
+.app-header h2 {
+    font-size: 22px;
+    color: #a78bfa;
+}
+
+.app-header p {
+    font-size: 13px;
+    color: #9ca3af;
+    margin-top: 4px;
+}
+
+.app-body {
+    padding: 25px 20px;
+}
+
+/* Input Row */
+.input-area {
+    display: flex;
+    position: relative;
+    margin-bottom: 15px;
+}
+
+#passwordInput {
+    width: 100%;
+    background-color: #1f2937;
+    border: 1px solid #374151;
+    color: white;
+    padding: 14px 50px 14px 14px;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+}
+
+#toggleVisibilityBtn {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+/* Strength Meter Track & Fill Bar */
+.meter-container {
+    background-color: #374151;
+    height: 8px;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 8px;
+}
+
+.strength-bar {
+    height: 100%;
+    width: 0%; /* Dynamic control variable managed by JS */
+    transition: width 0.3s ease, background-color 0.3s ease;
+}
+
+.strength-text {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: #9ca3af;
+}
+
+/* Checklist UI */
+.requirements h3 {
+    font-size: 14px;
+    color: #d1d5db;
+    margin-bottom: 10px;
+}
+
+.requirements ul {
+    list-style: none;
+}
+
+.requirements ul li {
+    font-size: 14px;
+    margin-bottom: 8px;
+    transition: color 0.2s;
+}
+
+.requirements ul li.invalid {
+    color: #ef4444; /* Red for unfulfilled rules */
+}
+
+.requirements ul li.valid {
+    color: #10b981; /* Green for fulfilled rules */
+}
+
+/* Action Button */
+.action-btn {
+    width: 100%;
+    background-color: #6d28d9;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: background 0.2s;
+}
+
+.action-btn:hover {
+    background-color: #5b21b6;
+}
